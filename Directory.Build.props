@@ -1,0 +1,11 @@
+<Project>
+  <PropertyGroup>
+    <LangVersion>14</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Deterministic>true</Deterministic>
+    <Company>NQJudge</Company>
+    <Product>NQJudge</Product>
+    <Version>1.0.0</Version>
+  </PropertyGroup>
+</Project>

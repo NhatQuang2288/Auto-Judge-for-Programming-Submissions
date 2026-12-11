@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <!-- Core để net10.0 (đa nền tảng) để chạy được unit test ở mọi nơi;
+         phần Job Object chỉ kích hoạt khi chạy trên Windows. -->
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>AutoJudge.Core</RootNamespace>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="ClosedXML" Version="0.105.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- Mã nguồn helper nqrun và bits/stdc++.h được nhúng, giải nén / biên dịch khi chạy trên macOS. -->
+    <EmbeddedResource Include="Native/nqrun.c" />
+    <EmbeddedResource Include="Native/include/bits/stdc++.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="AutoJudge.Tests" />
+  </ItemGroup>
+</Project>

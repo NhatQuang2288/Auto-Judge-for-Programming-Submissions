@@ -1,0 +1,2180 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>files</key>
+	<dict>
+		<key>Resources/NQJudge.icns</key>
+		<data>
+		eB3KQizd94HGjNnT82kqDu9KC+c=
+		</data>
+	</dict>
+	<key>files2</key>
+	<dict>
+		<key>MacOS/AutoJudge.Core.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			LsIVJLJytnfF+PK3ioNIkWSA4zI=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"2ec21524b272b677c5f8f2b78a8348916480e332"</string>
+		</dict>
+		<key>MacOS/Avalonia.Base.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			OOC5FvZmMVxyJ4ecJHHeDcT/HcM=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"38e0b916f666315c7227879c2471de0dc4ff1dc3"</string>
+		</dict>
+		<key>MacOS/Avalonia.Controls.DataGrid.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			kIt7yJRFT/GISkLMNTgZ7ieKB/4=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"908b7bc894454ff1884a42cc353819ee278a07fe"</string>
+		</dict>
+		<key>MacOS/Avalonia.Controls.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			OxYj+AE+QWnko4rlZu5r5tEOPEo=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"3b1623f8013e4169e4a38ae566ee6be6d10e3c4a"</string>
+		</dict>
+		<key>MacOS/Avalonia.DesignerSupport.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			7A6LJiU40Wm4IBpOkywWoLtHjJQ=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"ec0e8b262538d169b8201a4e932c16a0bb478c94"</string>
+		</dict>
+		<key>MacOS/Avalonia.Desktop.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			x3Yt47vpnKbeofad0fLIwbOZywU=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"c7762de3bbe99ca6dea1f69dd1f2c8c1b399cb05"</string>
+		</dict>
+		<key>MacOS/Avalonia.Dialogs.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			vgr04PJZ7zzvUObYzv3olyFuP2Y=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"be0af4e0f259ef3cef50e6d8cefde897216e3f66"</string>
+		</dict>
+		<key>MacOS/Avalonia.Fonts.Inter.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			2EOrkeA8wUZrdNVGAGM57oNedv8=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"d843ab91e03cc1466b74d546006339ee835e76ff"</string>
+		</dict>
+		<key>MacOS/Avalonia.FreeDesktop.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			22p0WfIsA9YLBqHKyHTkeWPuTrg=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"db6a7459f22c03d60b06a1cac874e47963ee4eb8"</string>
+		</dict>
+		<key>MacOS/Avalonia.Markup.Xaml.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			B/45pIV/5eQcWKJJB5oF2xteSE8=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"07fe39a4857fe5e41c58a249079a05db1b5e484f"</string>
+		</dict>
+		<key>MacOS/Avalonia.Markup.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			SSSU5qu4oJFGRXKvK80vAB1JhSk=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"492494e6abb8a091464572af2bcd2f001d498529"</string>
+		</dict>
+		<key>MacOS/Avalonia.Metal.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			mD99De2FNbiLFBVxK3sO9KNaGj0=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"983f7d0ded8535b88b1415712b7b0ef4a35a1a3d"</string>
+		</dict>
+		<key>MacOS/Avalonia.MicroCom.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			aI1YpUd5hhNYI5M5ILguA3fCL5g=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"688d58a5477986135823933920b82e0377c22f98"</string>
+		</dict>
+		<key>MacOS/Avalonia.Native.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			r+sgaeY/ApM0kjLqcN+sEzA0i9I=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"afeb2069e63f0293349232ea70dfac1330348bd2"</string>
+		</dict>
+		<key>MacOS/Avalonia.OpenGL.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			afVbVk38QgcQnso+1hOPie+vqVw=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"69f55b564dfc4207109eca3ed6138f89efafa95c"</string>
+		</dict>
+		<key>MacOS/Avalonia.Remote.Protocol.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			Boe352Y1gvy6Alo3PIUsKNYi6g0=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"0687b7e7663582fcba025a373c852c28d622ea0d"</string>
+		</dict>
+		<key>MacOS/Avalonia.Skia.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			HxLEF3R6jV9dCp90/8+VLjR4UlU=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"1f12c417747a8d5f5d0a9f74ffcf952e34785255"</string>
+		</dict>
+		<key>MacOS/Avalonia.Themes.Fluent.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			Va0M1SpA9mChFBS+Ldj329xx4gI=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"55ad0cd52a40f660a11414be2dd8f7dbdc71e202"</string>
+		</dict>
+		<key>MacOS/Avalonia.Vulkan.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			+dHvnC7PsU5binZb//no1lszLpU=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"f9d1ef9c2ecfb14e5b8a765bfff9e8d65b332e95"</string>
+		</dict>
+		<key>MacOS/Avalonia.Win32.Automation.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			zvkp8YYxNLjxDybaB5R/accDta0=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"cef929f1863134b8f10f26da07947f69c703b5ad"</string>
+		</dict>
+		<key>MacOS/Avalonia.Win32.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			c+2TdjPTzvcf0g7vFqslCFh/++U=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"73ed937633d3cef71fd20eef16ab2508587ffbe5"</string>
+		</dict>
+		<key>MacOS/Avalonia.X11.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			GlZ3Di+R0l7+1pVJu1TGQOF77+4=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"1a56770e2f91d25efed69549bb54c640e17befee"</string>
+		</dict>
+		<key>MacOS/Avalonia.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			5XV6WB8kYyJ4RLl1QhtRY5Ay5DE=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"e5757a581f2463227844b975421b51639032e431"</string>
+		</dict>
+		<key>MacOS/ClosedXML.Parser.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			cuKFutS2E5JJg8Wpbg4J0SmkXPM=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"72e285bad4b613924983c5a96e0e09d129a45cf3"</string>
+		</dict>
+		<key>MacOS/ClosedXML.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			A//7Ox9YMPrAXQtWua8I5X8dbmE=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"03fffb3b1f5830fac05d0b56b9af08e57f1d6e61"</string>
+		</dict>
+		<key>MacOS/DocumentFormat.OpenXml.Framework.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			gPencirOZeDAEd5oF6FhBjLPsmc=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"80f7a7722ace65e0c011de6817a1610632cfb267"</string>
+		</dict>
+		<key>MacOS/DocumentFormat.OpenXml.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			JPGO/WBzWHqPWI2gcqbBkLF9dx0=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"24f18efd6073587a8f588da072a6c190b17d771d"</string>
+		</dict>
+		<key>MacOS/ExcelNumberFormat.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			Yvhjn4er7xLr9AbqNOHs+CQO7nQ=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"62f8639f87abef12ebf406ea34e1ecf8240eee74"</string>
+		</dict>
+		<key>MacOS/HarfBuzzSharp.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			q2ejwTGk+lWORzLsc3BSLBG+P7k=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"ab67a3c131a4fa558e4732ec7370522c11be3fb9"</string>
+		</dict>
+		<key>MacOS/MicroCom.Runtime.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			Tom1kBprfmJlsSQbXejW7lGKy+Y=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"4e89b5901a6b7e6265b1241b5de8d6ee518acbe6"</string>
+		</dict>
+		<key>MacOS/Microsoft.CSharp.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			sxpxCBASrcVp3RXEOelahnYGdYw=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"b31a71081012adc569dd15c439e95a867606758c"</string>
+		</dict>
+		<key>MacOS/Microsoft.VisualBasic.Core.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			H0SYeI06ffjO7X+CHMhlqDHtvwM=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"1f4498788d3a7df8ceed7f821cc865a831edbf03"</string>
+		</dict>
+		<key>MacOS/Microsoft.VisualBasic.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			lpJd2Oy2gIyY47p8awNiruYwQ7U=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"96925dd8ecb6808c98e3ba7c6b0362aee63043b5"</string>
+		</dict>
+		<key>MacOS/Microsoft.Win32.Primitives.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			EwazTn4ljwJlKDEi8UebCEbVHbE=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"1306b34e7e258f0265283122f1479b0846d51db1"</string>
+		</dict>
+		<key>MacOS/Microsoft.Win32.Registry.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			VAejRCtNGCexgPqGbxvBvGr9Kzk=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"5407a3442b4d1827b180fa866f1bc1bc6afd2b39"</string>
+		</dict>
+		<key>MacOS/NQJudge.deps.json</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			MxUOuy0yBpf9322o2LHvf0ZtUgo=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"33150ebb2d320697fddf6da8d8b1ef7f466d520a"</string>
+		</dict>
+		<key>MacOS/NQJudge.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			rDBsRpZx1zahN1bOv+qQk85fKQ0=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"ac306c469671d736a13756cebfea9093ce5f290d"</string>
+		</dict>
+		<key>MacOS/NQJudge.runtimeconfig.json</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			Pei81UhMeUearnftOJi5bpGBaCM=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"3de8bcd5484c79479aae77ed3898b96e91816823"</string>
+		</dict>
+		<key>MacOS/RBush.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			JLKhwUBpCIObc9GILcf3d42DTPw=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"24b2a1c1406908839b73d1882dc7f7778d834cfc"</string>
+		</dict>
+		<key>MacOS/SixLabors.Fonts.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			P3mlzfUR2mYydagRiZOVxbooiNY=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"3f79a5cdf511da663275a811899395c5ba2888d6"</string>
+		</dict>
+		<key>MacOS/SkiaSharp.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			P3cHyq3xNW7XP0OAisES3huTwKo=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"3f7707caadf1356ed73f43808ac112de1b93c0aa"</string>
+		</dict>
+		<key>MacOS/System.AppContext.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			ftCoI0gRqUxXZC5ynlk1XTjfFHE=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"7ed0a8234811a94c57642e729e59355d38df1471"</string>
+		</dict>
+		<key>MacOS/System.Buffers.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			Zl6Jex7fBW3IIdOZcZv85W9J68k=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"665e897b1edf056dc821d399719bfce56f49ebc9"</string>
+		</dict>
+		<key>MacOS/System.Collections.Concurrent.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			cGm2Ehon1qgN8JGSIiAwkIijmHY=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"7069b6121a27d6a80df091922220309088a39876"</string>
+		</dict>
+		<key>MacOS/System.Collections.Immutable.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			6t3yDSDBTk8/2Hs/NCCDkLSeNo4=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"eaddf20d20c14e4f3fd87b3f34208390b49e368e"</string>
+		</dict>
+		<key>MacOS/System.Collections.NonGeneric.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			/TaHGSF6INVsKWQh6hehLLC/Dg0=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"fd368719217a20d56c296421ea17a12cb0bf0e0d"</string>
+		</dict>
+		<key>MacOS/System.Collections.Specialized.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			FoXgL7gdOcGq+xY/S2x5E62NdwM=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"1685e02fb81d39c1aafb163f4b6c7913ad8d7703"</string>
+		</dict>
+		<key>MacOS/System.Collections.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			fXa8d3+2bpBn48HykLzqM9okGJA=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"7d76bc777fb66e9067e3c1f290bcea33da241890"</string>
+		</dict>
+		<key>MacOS/System.ComponentModel.Annotations.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			5JvAo949VRO/VG3Qwh83yP0LrEQ=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"e49bc0a3de3d5513bf546dd0c21f37c8fd0bac44"</string>
+		</dict>
+		<key>MacOS/System.ComponentModel.DataAnnotations.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			flGLn9ReP5Bndk88EIGm5/3Vfd0=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"7e518b9fd45e3f9067764f3c1081a6e7fdd57ddd"</string>
+		</dict>
+		<key>MacOS/System.ComponentModel.EventBasedAsync.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			yZxXNZpbO6KTstLJ6/LeY1P1KGM=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"c99c57359a5b3ba293b2d2c9ebf2de6353f52863"</string>
+		</dict>
+		<key>MacOS/System.ComponentModel.Primitives.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			wCnEoGpnJqARmkARIPDbwYBk3Qk=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"c029c4a06a6726a0119a401120f0dbc18064dd09"</string>
+		</dict>
+		<key>MacOS/System.ComponentModel.TypeConverter.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			8X3lTtjf9OJB0n1O9Zls8rYiDRs=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"f17de54ed8dff4e241d27d4ef5996cf2b6220d1b"</string>
+		</dict>
+		<key>MacOS/System.ComponentModel.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			A4KwNo2vi3TPMI45iD8MPA9vcjw=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"0382b0368daf8b74cf308e39883f0c3c0f6f723c"</string>
+		</dict>
+		<key>MacOS/System.Configuration.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			6zxbFcLjVZ3MT+57rhPK1P9ZIL8=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"eb3c5b15c2e3559dcc4fee7bae13cad4ff5920bf"</string>
+		</dict>
+		<key>MacOS/System.Console.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			PsZNpgHYCk2Txrz31ugsaAbe3EY=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"3ec64da601d80a4d93c6bcf7d6e82c6806dedc46"</string>
+		</dict>
+		<key>MacOS/System.Core.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			yoIj7pHgL6rXKUr+/TEIMq5lUoc=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"ca8223ee91e02faad7294afefd310832ae655287"</string>
+		</dict>
+		<key>MacOS/System.Data.Common.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			u+P4vwFGnjH1o7RbRMpTUctJCBY=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"bbe3f8bf01469e31f5a3b45b44ca5351cb490816"</string>
+		</dict>
+		<key>MacOS/System.Data.DataSetExtensions.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			ewBK0rYOukDfDFJu9HmlO5UaaR8=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"7b004ad2b60eba40df0c526ef479a53b951a691f"</string>
+		</dict>
+		<key>MacOS/System.Data.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			of7/REZoMhKU37ehnDUApsWc5dI=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"a1feff444668321294dfb7a19c3500a6c59ce5d2"</string>
+		</dict>
+		<key>MacOS/System.Diagnostics.Contracts.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			V+tgxycmFqJKP980RwaRtITx/mo=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"57eb60c7272616a24a3fdf34470691b484f1fe6a"</string>
+		</dict>
+		<key>MacOS/System.Diagnostics.Debug.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			ZCLh5nkdWkxVRcrkHnUNK49TbWQ=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"6422e1e6791d5a4c5545cae41e750d2b8f536d64"</string>
+		</dict>
+		<key>MacOS/System.Diagnostics.DiagnosticSource.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			A1n+XN/KzJcO8I4zk3ZSeCTg2R0=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"0359fe5cdfcacc970ef08e339376527824e0d91d"</string>
+		</dict>
+		<key>MacOS/System.Diagnostics.FileVersionInfo.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			B0zV17BuNff/qNnyJ/k3oQ2N6Ik=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"074cd5d7b06e35f7ffa8d9f227f937a10d8de889"</string>
+		</dict>
+		<key>MacOS/System.Diagnostics.Process.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			Tvo5XL4+pX9lvpnwjvzvS+PjO5g=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"4efa395cbe3ea57f65be99f08efcef4be3e33b98"</string>
+		</dict>
+		<key>MacOS/System.Diagnostics.StackTrace.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			RDx1N8B/z2KlXwx5+1Xee4G3Mis=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"443c7537c07fcf62a55f0c79fb55de7b81b7322b"</string>
+		</dict>
+		<key>MacOS/System.Diagnostics.TextWriterTraceListener.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			aoL6nEW5uBNaUZy4EZeapaLvh1s=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"6a82fa9c45b9b8135a519cb811979aa5a2ef875b"</string>
+		</dict>
+		<key>MacOS/System.Diagnostics.Tools.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			DsX/lcJE6lGcj88YyTml2itC62w=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"0ec5ff95c244ea519c8fcf18c939a5da2b42eb6c"</string>
+		</dict>
+		<key>MacOS/System.Diagnostics.TraceSource.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			gyVA7FKcwgauV/yWPpCL0CZjfhA=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"832540ec529cc206ae57fc963e908bd026637e10"</string>
+		</dict>
+		<key>MacOS/System.Diagnostics.Tracing.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			iaUGLlU1mc2es2YXZ99gG++b5XI=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"89a5062e553599cd9eb3661767df601bef9be572"</string>
+		</dict>
+		<key>MacOS/System.Drawing.Primitives.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			rcA7uiwy5jUzXLxVarvv8iVP3ws=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"adc03bba2c32e635335cbc556abbeff2254fdf0b"</string>
+		</dict>
+		<key>MacOS/System.Drawing.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			4DmlrKWuCFMllCC+j+TBcEP0RTc=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"e039a5aca5ae0853259420be8fe4c17043f44537"</string>
+		</dict>
+		<key>MacOS/System.Dynamic.Runtime.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			iJLSxzOq3Q/woGa+OOK+MrVImpI=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"8892d2c733aadd0ff0a066be38e2be32b5489a92"</string>
+		</dict>
+		<key>MacOS/System.Formats.Asn1.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			OmShueIqDYOltoKiuDDuDE+x2XU=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"3a64a1b9e22a0d83a5b682a2b830ee0c4fb1d975"</string>
+		</dict>
+		<key>MacOS/System.Formats.Tar.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			krrHA484bE9VmIRuZbLCoVdoqVw=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"92bac7038f386c4f5598846e65b2c2a15768a95c"</string>
+		</dict>
+		<key>MacOS/System.Globalization.Calendars.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			CJtpZ3hDocgHwbk/wupO2A62oHc=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"089b69677843a1c807c1b93fc2ea4ed80eb6a077"</string>
+		</dict>
+		<key>MacOS/System.Globalization.Extensions.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			7WpaTy94MgTLJ9Is3YAsaHT0iQU=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"ed6a5a4f2f783204cb27d22cdd802c6874f48905"</string>
+		</dict>
+		<key>MacOS/System.Globalization.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			vI4qzY3AZzGfXO9r/GZ1g8Yjj8c=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"bc8e2acd8dc067319f5cef6bfc667583c6238fc7"</string>
+		</dict>
+		<key>MacOS/System.IO.Compression.Brotli.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			cQmBOUKKh6HAIsV4+7R0JKtzLrA=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"71098139428a87a1c022c578fbb47424ab732eb0"</string>
+		</dict>
+		<key>MacOS/System.IO.Compression.FileSystem.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			UKcTDXwPEWvZhLOjFA+E5BHya10=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"50a7130d7c0f116bd984b3a3140f84e411f26b5d"</string>
+		</dict>
+		<key>MacOS/System.IO.Compression.ZipFile.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			hymnhX1aUCftShL3441bef+hIqs=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"8729a7857d5a5027ed4a12f7e38d5b79ffa122ab"</string>
+		</dict>
+		<key>MacOS/System.IO.Compression.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			d8JX6VsslMuKG7v97BscJoTc7WQ=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"77c257e95b2c94cb8a1bbbfdec1b1c2684dced64"</string>
+		</dict>
+		<key>MacOS/System.IO.FileSystem.AccessControl.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			hZ5zr4MalSFHQSUg2cNEpSPVKxM=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"859e73af831a952147412520d9c344a523d52b13"</string>
+		</dict>
+		<key>MacOS/System.IO.FileSystem.DriveInfo.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			HOFixn4dpK4OyURYJkN3a4dTNFA=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"1ce162c67e1da4ae0ec944582643776b87533450"</string>
+		</dict>
+		<key>MacOS/System.IO.FileSystem.Primitives.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			HuErg7kOo8btW5tQ3EHNrlNFoQs=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"1ee12b83b90ea3c6ed5b9b50dc41cdae5345a10b"</string>
+		</dict>
+		<key>MacOS/System.IO.FileSystem.Watcher.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			7vGPBxrrcnnrRHOUeB1XkVlAbUg=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"eef18f071aeb7279eb447394781d579159406d48"</string>
+		</dict>
+		<key>MacOS/System.IO.FileSystem.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			XKsrdzOZZ0VcYdjwHnDSX//uaxk=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"5cab2b77339967455c61d8f01e70d25fffee6b19"</string>
+		</dict>
+		<key>MacOS/System.IO.IsolatedStorage.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			jfOU/32C6SruHSlEt5nMpRhSzfE=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"8df394ff7d82e92aee1d2944b799cca51852cdf1"</string>
+		</dict>
+		<key>MacOS/System.IO.MemoryMappedFiles.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			4NPabncmDWkerD67kPC4lFIkAXY=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"e0d3da6e77260d691eac3ebb90f0b89452240176"</string>
+		</dict>
+		<key>MacOS/System.IO.Packaging.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			8Qm66OYzszJ97PzwN2OfeX2qNYI=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"f109bae8e633b3327decfcf037639f797daa3582"</string>
+		</dict>
+		<key>MacOS/System.IO.Pipelines.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			Icbl2AfrKHicM5J+iEPDjw0ieXg=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"21c6e5d807eb28789c33927e8843c38f0d227978"</string>
+		</dict>
+		<key>MacOS/System.IO.Pipes.AccessControl.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			/NZ3FSypJ/2I7K5TQ/izSiD+2+w=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"fcd677152ca927fd88ecae5343f8b34a20fedbec"</string>
+		</dict>
+		<key>MacOS/System.IO.Pipes.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			mqrGvJxOIKHgyqxcuK/9u/e90Lo=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"9aaac6bc9c4e20a1e0caac5cb8affdbbf7bdd0ba"</string>
+		</dict>
+		<key>MacOS/System.IO.UnmanagedMemoryStream.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			X0kVpe+sHnyXBkQzyunZlh0aDxU=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"5f4915a5efac1e7c97064433cae9d9961d1a0f15"</string>
+		</dict>
+		<key>MacOS/System.IO.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			RZwRFYdCuNR5IbR8ciNtTuXAsfs=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"459c11158742b8d47921b47c72236d4ee5c0b1fb"</string>
+		</dict>
+		<key>MacOS/System.Linq.AsyncEnumerable.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			7uAj/WdJVx1g5PdMZDii/P0SblM=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"eee023fd6749571d60e4f74c6438a2fcfd126e53"</string>
+		</dict>
+		<key>MacOS/System.Linq.Expressions.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			v/AnfbRK4xwsq5EjSGiDbVO5Wsg=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"bff0277db44ae31c2cab91234868836d53b95ac8"</string>
+		</dict>
+		<key>MacOS/System.Linq.Parallel.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			V8TDz4lMyEw5Zuk7iRH3fPBUE58=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"57c4c3cf894cc84c3966e93b8911f77cf054139f"</string>
+		</dict>
+		<key>MacOS/System.Linq.Queryable.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			7CQlPmx4uSMxxd1sJb0ZjqnVAkA=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"ec24253e6c78b92331c5dd6c25bd198ea9d50240"</string>
+		</dict>
+		<key>MacOS/System.Linq.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			yqc2n1iZBsQf4LXzJcoLjIsYG0I=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"caa7369f589906c41fe0b5f325ca0b8c8b181b42"</string>
+		</dict>
+		<key>MacOS/System.Memory.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			9JluCx17ZX392Ai8kS5xIjDFQaQ=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"f4996e0b1d7b657dfdd808bc912e712230c541a4"</string>
+		</dict>
+		<key>MacOS/System.Net.Http.Json.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			ttpK02J+7zgD5liOI0rfshZiTxU=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"b6da4ad3627eef3803e6588e234adfb216624f15"</string>
+		</dict>
+		<key>MacOS/System.Net.Http.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			xiiXfhdZylKwYEP9QN/aaI0QYjU=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"c628977e1759ca52b06043fd40dfda688d106235"</string>
+		</dict>
+		<key>MacOS/System.Net.HttpListener.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			tmdFi9QgAQK16wjVixI776kH02c=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"b667458bd4200102b5eb08d58b123befa907d367"</string>
+		</dict>
+		<key>MacOS/System.Net.Mail.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			2pNBTaPIk7LewIWgJT1r4lbNRe4=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"da93414da3c893b2dec085a0253d6be256cd45ee"</string>
+		</dict>
+		<key>MacOS/System.Net.NameResolution.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			26fbLrLK9/InAVf3C+EBDVedy7U=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"dba7db2eb2caf7f2270157f70be1010d579dcbb5"</string>
+		</dict>
+		<key>MacOS/System.Net.NetworkInformation.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			P6aFMGjdPLKP6smaN6no/oAJsi0=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"3fa6853068dd3cb28feac99a37a9e8fe8009b22d"</string>
+		</dict>
+		<key>MacOS/System.Net.Ping.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			CBq584NY4Cvf0NJiypzxTYT3E28=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"081ab9f38358e02bdfd0d262ca9cf14d84f7136f"</string>
+		</dict>
+		<key>MacOS/System.Net.Primitives.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			7vc1RKWSWEX+eDUIF151mOoUM3w=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"eef73544a5925845fe783508175e7598ea14337c"</string>
+		</dict>
+		<key>MacOS/System.Net.Quic.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			az99R+Qk0Hd9h7aBU+vQPV0ir/A=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"6b3f7d47e424d0777d87b68153ebd03d5d22aff0"</string>
+		</dict>
+		<key>MacOS/System.Net.Requests.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			YCJHQ407IwJQ4nmNJAGXuCyTwHg=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"602247438d3b230250e2798d240197b82c93c078"</string>
+		</dict>
+		<key>MacOS/System.Net.Security.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			hUw/Zt1I29yS2dtzMlx4pQ2iRuc=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"854c3f66dd48dbdc92d9db73325c78a50da246e7"</string>
+		</dict>
+		<key>MacOS/System.Net.ServerSentEvents.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			BbXIaAgt++Pz7RZv7hHUxIwyyKw=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"05b5c868082dfbe3f3ed166fee11d4c48c32c8ac"</string>
+		</dict>
+		<key>MacOS/System.Net.ServicePoint.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			Op55sxApmnt8VwEeTra819XLS0w=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"3a9e79b310299a7b7c57011e4eb6bcd7d5cb4b4c"</string>
+		</dict>
+		<key>MacOS/System.Net.Sockets.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			e2aEJle1CKAJhfBTMi43I8KCv/w=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"7b66842657b508a00985f053322e3723c282bffc"</string>
+		</dict>
+		<key>MacOS/System.Net.WebClient.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			T9WQ2rrc2aSfheb8nUQEVE0FqB8=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"4fd590dabadcd9a49f85e6fc9d4404544d05a81f"</string>
+		</dict>
+		<key>MacOS/System.Net.WebHeaderCollection.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			3bFGd/xtT64xFbzS6YcjBZX9AZw=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"ddb14677fc6d4fae3115bcd2e987230595fd019c"</string>
+		</dict>
+		<key>MacOS/System.Net.WebProxy.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			sTJ9HWM+iNiXXLq8aSbnh3flN1M=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"b1327d1d633e88d8975cbabc6926e78777e53753"</string>
+		</dict>
+		<key>MacOS/System.Net.WebSockets.Client.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			GOVzaTB6M9fIAzB4HdfvH/o9qhc=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"18e57369307a33d7c80330781dd7ef1ffa3daa17"</string>
+		</dict>
+		<key>MacOS/System.Net.WebSockets.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			yosoLPJm25im7CD0mb9s4jMVcpc=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"ca8b282cf266db98a6ec20f499bf6ce233157297"</string>
+		</dict>
+		<key>MacOS/System.Net.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			SL1i/zLCOI5C8ECWSSZTjNo8rlc=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"48bd62ff32c2388e42f040964926538cda3cae57"</string>
+		</dict>
+		<key>MacOS/System.Numerics.Vectors.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			eKbsb9c9AlTVWX5ZaRpcGnXMthA=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"78a6ec6fd73d0254d5597e59691a5c1a75ccb610"</string>
+		</dict>
+		<key>MacOS/System.Numerics.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			zoLZlJvpyVSQqE2alkVqY9rRbhk=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"ce82d9949be9c95490a84d9a96456a63dad16e19"</string>
+		</dict>
+		<key>MacOS/System.ObjectModel.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			yaL0OACLuWcyFTwx6fkykQSKH1s=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"c9a2f438008bb96732153c31e9f93291048a1f5b"</string>
+		</dict>
+		<key>MacOS/System.Private.CoreLib.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			da+QxmF1EvJFx31/qqMPDZhpkjE=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"75af90c6617512f245c77d7faaa30f0d98699231"</string>
+		</dict>
+		<key>MacOS/System.Private.DataContractSerialization.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			nO8dDcuHvAH38hNtG7Jf2hr34/k=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"9cef1d0dcb87bc01f7f2136d1bb25fda1af7e3f9"</string>
+		</dict>
+		<key>MacOS/System.Private.Uri.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			ZosO4eojbrY4kTpeJpto4fD/U4Y=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"668b0ee1ea236eb638913a5e269b68e1f0ff5386"</string>
+		</dict>
+		<key>MacOS/System.Private.Xml.Linq.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			mG7EoJC5vbLmwVpG+6VNvgq+DVI=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"986ec4a090b9bdb2e6c15a46fba54dbe0abe0d52"</string>
+		</dict>
+		<key>MacOS/System.Private.Xml.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			TtwFYtvJS4SREhiaW8by9sWq+60=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"4edc0562dbc94b849112189a5bc6f2f6c5aafbad"</string>
+		</dict>
+		<key>MacOS/System.Reflection.DispatchProxy.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			Eev3mZxFrFBJPL1fkv7d3NJ5emk=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"11ebf7999c45ac50493cbd5f92fedddcd2797a69"</string>
+		</dict>
+		<key>MacOS/System.Reflection.Emit.ILGeneration.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			PryDuh00uaCn+FstEBLL8ix75LU=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"3ebc83ba1d34b9a0a7f85b2d1012cbf22c7be4b5"</string>
+		</dict>
+		<key>MacOS/System.Reflection.Emit.Lightweight.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			rRcPvv9GOz9iWsCBoLFFHhynCFo=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"ad170fbeff463b3f625ac081a0b1451e1ca7085a"</string>
+		</dict>
+		<key>MacOS/System.Reflection.Emit.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			0SmunSvH0nf0or2e2RBY/0tsx7o=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"d129ae9d2bc7d277f4a2bd9ed91058ff4b6cc7ba"</string>
+		</dict>
+		<key>MacOS/System.Reflection.Extensions.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			ShV5laZ3pD9teUSUqU+AGbO2S3c=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"4a157995a677a43f6d794494a94f8019b3b64b77"</string>
+		</dict>
+		<key>MacOS/System.Reflection.Metadata.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			f9NY/AxF7vzyCq+07ierf6DmtVI=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"7fd358fc0c45eefcf20aafb4ee27ab7fa0e6b552"</string>
+		</dict>
+		<key>MacOS/System.Reflection.Primitives.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			uFinFPWibpwV0z+S1xS1+JU2/IY=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"b858a714f5a26e9c15d33f92d714b5f89536fc86"</string>
+		</dict>
+		<key>MacOS/System.Reflection.TypeExtensions.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			XnV1qcNQELG43g/wvXkQCXwDbRU=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"5e7575a9c35010b1b8de0ff0bd7910097c036d15"</string>
+		</dict>
+		<key>MacOS/System.Reflection.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			p1wJmnslknfJPZgvK3WwTphXccU=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"a75c099a7b259277c93d982f2b75b04e985771c5"</string>
+		</dict>
+		<key>MacOS/System.Resources.Reader.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			X9DD1Gf0XGOWlDwLB+ZxxGmSOMc=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"5fd0c3d467f45c6396943c0b07e671c4699238c7"</string>
+		</dict>
+		<key>MacOS/System.Resources.ResourceManager.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			2Hnu3FrYdszG8PXzmoiqBycpGe8=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"d879eedc5ad876ccc6f0f5f39a88aa07272919ef"</string>
+		</dict>
+		<key>MacOS/System.Resources.Writer.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			xswsfUmmNfYv0tWDq7GZN9Lv3Xc=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"c6cc2c7d49a635f62fd2d583abb19937d2efdd77"</string>
+		</dict>
+		<key>MacOS/System.Runtime.CompilerServices.Unsafe.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			EGfFFJQ5d7Mv1DBsyz6gy9YM02U=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"1067c514943977b32fd4306ccb3ea0cbd60cd365"</string>
+		</dict>
+		<key>MacOS/System.Runtime.CompilerServices.VisualC.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			1xplHOum8L1Q+Ce3E6DQfN1pqxA=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"d71a651ceba6f0bd50f827b713a0d07cdd69ab10"</string>
+		</dict>
+		<key>MacOS/System.Runtime.Extensions.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			pYPkeEuny/pZO69cKcQqqVoTOFU=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"a583e4784ba7cbfa593baf5c29c42aa95a133855"</string>
+		</dict>
+		<key>MacOS/System.Runtime.Handles.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			JsPw/C2lLZTtwfeLdS7xiXHg+4w=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"26c3f0fc2da52d94edc1f78b752ef18971e0fb8c"</string>
+		</dict>
+		<key>MacOS/System.Runtime.InteropServices.JavaScript.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			4n5AkkUE0FZ36PcZWiOuafvd7rA=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"e27e40924504d05677e8f7195a23ae69fbddeeb0"</string>
+		</dict>
+		<key>MacOS/System.Runtime.InteropServices.RuntimeInformation.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			c5X21o1qBKSh45WLxgQNvHF6VKk=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"7395f6d68d6a04a4a1e3958bc6040dbc717a54a9"</string>
+		</dict>
+		<key>MacOS/System.Runtime.InteropServices.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			xaY/gagWZ+3pe57y+O9UrrWtWAg=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"c5a63f81a81667ede97b9ef2f8ef54aeb5ad5808"</string>
+		</dict>
+		<key>MacOS/System.Runtime.Intrinsics.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			aQhE+A6LiW4ciSjg7wp/N+107qQ=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"690844f80e8b896e1c8928e0ef0a7f37ed74eea4"</string>
+		</dict>
+		<key>MacOS/System.Runtime.Loader.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			ZT6rqmND4vGBUn4CPjK7DeugeaQ=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"653eabaa6343e2f181527e023e32bb0deba079a4"</string>
+		</dict>
+		<key>MacOS/System.Runtime.Numerics.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			atrybJpA2QcWTtykDLTzEzCvjxI=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"6adaf26c9a40d907164edca40cb4f31330af8f12"</string>
+		</dict>
+		<key>MacOS/System.Runtime.Serialization.Formatters.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			1RrxBDzPOkCsrEDYdY/Ro0OXwNM=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"d51af1043ccf3a40acac40d8758fd1a34397c0d3"</string>
+		</dict>
+		<key>MacOS/System.Runtime.Serialization.Json.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			qos/Ir5xZ5fa8Qv/yOEqJA3gLnk=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"aa8b3f22be716797daf10bffc8e12a240de02e79"</string>
+		</dict>
+		<key>MacOS/System.Runtime.Serialization.Primitives.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			/CpLOd02q2FZ4KYIC60AETy9X8A=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"fc2a4b39dd36ab6159e0a6080bad00113cbd5fc0"</string>
+		</dict>
+		<key>MacOS/System.Runtime.Serialization.Xml.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			VboY0pPOhMPstqjkWKIzBYCRvbM=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"55ba18d293ce84c3ecb6a8e458a233058091bdb3"</string>
+		</dict>
+		<key>MacOS/System.Runtime.Serialization.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			IwYB2KbNygKKfdFkycJmuSXynWY=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"230601d8a6cdca028a7dd164c9c266b925f29d66"</string>
+		</dict>
+		<key>MacOS/System.Runtime.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			GKxhrDYB5AGkjQ/6SDBpF0HGiAE=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"18ac61ac3601e401a48d0ffa4830691741c68801"</string>
+		</dict>
+		<key>MacOS/System.Security.AccessControl.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			JPGfqLDnljyZmVQg5wd2In51qwk=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"24f19fa8b0e7963c99995420e70776227e75ab09"</string>
+		</dict>
+		<key>MacOS/System.Security.Claims.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			d4HTUTMGA27JCs0YONwg3ZlYztI=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"7781d3513306036ec90acd1838dc20dd9958ced2"</string>
+		</dict>
+		<key>MacOS/System.Security.Cryptography.Algorithms.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			nIsDoTavq2P3/DM5s+9KBQTmayQ=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"9c8b03a136afab63f7fc3339b3ef4a0504e66b24"</string>
+		</dict>
+		<key>MacOS/System.Security.Cryptography.Cng.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			/OI11/sFkc1ayqmsDot4UaKPChY=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"fce235d7fb0591cd5acaa9ac0e8b7851a28f0a16"</string>
+		</dict>
+		<key>MacOS/System.Security.Cryptography.Csp.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			bZ/aSBqm5Y8U/ogEqYslgwC2MyQ=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"6d9fda481aa6e58f14fe8804a98b258300b63324"</string>
+		</dict>
+		<key>MacOS/System.Security.Cryptography.Encoding.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			DntaVOsJO5xf6LQze0gUwoDbdOs=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"0e7b5a54eb093b9c5fe8b4337b4814c280db74eb"</string>
+		</dict>
+		<key>MacOS/System.Security.Cryptography.OpenSsl.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			7gMW2R7zWOP4sLgoq8Dgzk8zl0I=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"ee0316d91ef358e3f8b0b828abc0e0ce4f339742"</string>
+		</dict>
+		<key>MacOS/System.Security.Cryptography.Primitives.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			7zquDt8EkasS3hPjECtMU2QL6aI=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"ef3aae0edf0491ab12de13e3102b4c53640be9a2"</string>
+		</dict>
+		<key>MacOS/System.Security.Cryptography.X509Certificates.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			wnRk5EWlGXlMTFTYq+eTSY1Unmw=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"c27464e445a519794c4c54d8abe793498d549e6c"</string>
+		</dict>
+		<key>MacOS/System.Security.Cryptography.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			Kg2HUt7pKnVCQ0qJXPjNcYo2+qs=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"2a0d8752dee92a7542434a895cf8cd718a36faab"</string>
+		</dict>
+		<key>MacOS/System.Security.Principal.Windows.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			hvsm4yLLI4DY0LGDc+KR6mJvKnA=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"86fb26e322cb2380d8d0b18373e291ea626f2a70"</string>
+		</dict>
+		<key>MacOS/System.Security.Principal.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			/69N7hOe4W643K2T5MBO4myM7BU=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"ffaf4dee139ee16eb8dcad93e4c04ee26c8cec15"</string>
+		</dict>
+		<key>MacOS/System.Security.SecureString.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			gi0GO/w3KoRqjKLC5m854jzWRQM=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"822d063bfc372a846a8ca2c2e66f39e23cd64503"</string>
+		</dict>
+		<key>MacOS/System.Security.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			oc9YHKL9cNejOxOwn1lLO/9Ntug=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"a1cf581ca2fd70d7a33b13b09f594b3bff4db6e8"</string>
+		</dict>
+		<key>MacOS/System.ServiceModel.Web.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			DlVdH8YQ5Y8kLkStao+KQzwZDig=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"0e555d1fc610e58f242e44ad6a8f8a433c190e28"</string>
+		</dict>
+		<key>MacOS/System.ServiceProcess.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			ZvBd8V+ErU+u+k9g/wSLgUtkbl4=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"66f05df15f84ad4faefa4f60ff048b814b646e5e"</string>
+		</dict>
+		<key>MacOS/System.Text.Encoding.CodePages.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			MQsydG0BWujTeCn/fOsy74GxbNo=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"310b32746d015ae8d37829ff7ceb32ef81b16cda"</string>
+		</dict>
+		<key>MacOS/System.Text.Encoding.Extensions.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			kRVYx96NkoqzzB6i5MuHSua4gI8=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"911558c7de8d928ab3cc1ea2e4cb874ae6b8808f"</string>
+		</dict>
+		<key>MacOS/System.Text.Encoding.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			pYGsweh9MN+8MD7EJR6rqsC7kU4=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"a581acc1e87d30dfbc303ec4251eabaac0bb914e"</string>
+		</dict>
+		<key>MacOS/System.Text.Encodings.Web.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			XgaShqdYuF4+sSGzs0Dm/c+Wg14=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"5e069286a758b85e3eb121b3b340e6fdcf96835e"</string>
+		</dict>
+		<key>MacOS/System.Text.Json.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			52Jtt+XckqYsktfcB1zzu6f07Bw=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"e7626db7e5dc92a62c92d7dc075cf3bba7f4ec1c"</string>
+		</dict>
+		<key>MacOS/System.Text.RegularExpressions.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			w4HT2yi7cC7rK2dkeAIoNATsOFo=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"c381d3db28bb702eeb2b67647802283404ec385a"</string>
+		</dict>
+		<key>MacOS/System.Threading.AccessControl.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			AwbLlolJQqFtGZZTW251ZBzBazs=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"0306cb96894942a16d1996535b6e75641cc16b3b"</string>
+		</dict>
+		<key>MacOS/System.Threading.Channels.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			YuuPyGl8WuxCsdGY3RZ9iFS2PMs=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"62eb8fc8697c5aec42b1d198dd167d8854b63ccb"</string>
+		</dict>
+		<key>MacOS/System.Threading.Overlapped.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			PPAdnHcdQbWvYNUfK2cuaq8pMGw=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"3cf01d9c771d41b5af60d51f2b672e6aaf29306c"</string>
+		</dict>
+		<key>MacOS/System.Threading.Tasks.Dataflow.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			vFhusiPv4/mGgJn+HOmRaL2aO2A=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"bc586eb223efe3f9868099fe1ce99168bd9a3b60"</string>
+		</dict>
+		<key>MacOS/System.Threading.Tasks.Extensions.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			U3JUVhCVmF9LmqxpZ25RfNcN+Mo=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"537254561095985f4b9aac69676e517cd70df8ca"</string>
+		</dict>
+		<key>MacOS/System.Threading.Tasks.Parallel.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			Do31hjsZs93UPzLDnJbEQONUhyE=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"0e8df5863b19b3ddd43f32c39c96c440e3548721"</string>
+		</dict>
+		<key>MacOS/System.Threading.Tasks.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			Iqc3xohaKjI4NLLOg+IgioWzd6w=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"22a737c6885a2a323834b2ce83e2208a85b377ac"</string>
+		</dict>
+		<key>MacOS/System.Threading.Thread.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			j+piMJvHfy4A+kq7PoR4GTAumYw=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"8fea62309bc77f2e00fa4abb3e847819302e998c"</string>
+		</dict>
+		<key>MacOS/System.Threading.ThreadPool.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			8JKx8+npGE244W4f6ITIhFlHZ2s=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"f092b1f3e9e9184db8e16e1fe884c8845947676b"</string>
+		</dict>
+		<key>MacOS/System.Threading.Timer.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			Pn6ptg1crTAbQgnDLWKUc5Ei84U=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"3e7ea9b60d5cad301b4209c32d6294739122f385"</string>
+		</dict>
+		<key>MacOS/System.Threading.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			pV/RbVQkTC9l+2sJtbY9jcMOXDk=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"a55fd16d54244c2f65fb6b09b5b63d8dc30e5c39"</string>
+		</dict>
+		<key>MacOS/System.Transactions.Local.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			WJihxaxBU9+Tbe53gWdbsYfhf14=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"5898a1c5ac4153df936dee7781675bb187e17f5e"</string>
+		</dict>
+		<key>MacOS/System.Transactions.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			AZuTJsCTFbuVrVgi52rPFdwjwOI=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"019b9326c09315bb95ad5822e76acf15dc23c0e2"</string>
+		</dict>
+		<key>MacOS/System.ValueTuple.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			FGAIysrtTGb3iNcfmoIMMEFQcNQ=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"146008cacaed4c66f788d71f9a820c30415070d4"</string>
+		</dict>
+		<key>MacOS/System.Web.HttpUtility.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			N5FIjvgYz9YFl9V99MuqH5VD4uU=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"3791488ef818cfd60597d57df4cbaa1f9543e2e5"</string>
+		</dict>
+		<key>MacOS/System.Web.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			pd1ss4W7bh3ayQe9LYfMruUjlFY=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"a5dd6cb385bb6e1ddac907bd2d87ccaee5239456"</string>
+		</dict>
+		<key>MacOS/System.Windows.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			N3rjVSOD81Tmi/jef7CBglQK664=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"377ae3552383f354e68bf8de7fb08182540aebae"</string>
+		</dict>
+		<key>MacOS/System.Xml.Linq.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			yM6AkvDxgBNJXEkYYbq9vVmNMmo=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"c8ce8092f0f18013495c491861babdbd598d326a"</string>
+		</dict>
+		<key>MacOS/System.Xml.ReaderWriter.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			32d+heHQILJ4c/g/b0bdbgoUF0c=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"df677e85e1d020b27873f83f6f46dd6e0a141747"</string>
+		</dict>
+		<key>MacOS/System.Xml.Serialization.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			etZje5kMXWI4LhPv2iNY7QwCy9k=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"7ad6637b990c5d62382e13efda2358ed0c02cbd9"</string>
+		</dict>
+		<key>MacOS/System.Xml.XDocument.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			AwHbF6kG6VpLXmfwR0jWcHA0yWQ=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"0301db17a906e95a4b5e67f04748d6707034c964"</string>
+		</dict>
+		<key>MacOS/System.Xml.XPath.XDocument.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			u+uXnW0oJV5tRfLf3CgOQF6T5to=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"bbeb979d6d28255e6d45f2dfdc280e405e93e6da"</string>
+		</dict>
+		<key>MacOS/System.Xml.XPath.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			nhw8dE1I0GkDqxR6GBZVr4qc5rQ=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"9e1c3c744d48d06903ab147a181655af8a9ce6b4"</string>
+		</dict>
+		<key>MacOS/System.Xml.XmlDocument.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			AT4SviwMIONaPBsBgkAtEjimA68=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"013e12be2c0c20e35a3c1b0182402d1238a603af"</string>
+		</dict>
+		<key>MacOS/System.Xml.XmlSerializer.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			AxnrBJy5VvFo5Zirl7x5uZ2ulFM=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"0319eb049cb956f168e598ab97bc79b99dae9453"</string>
+		</dict>
+		<key>MacOS/System.Xml.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			WrfWBGvOOgHzJ50AwQtx+kJWPXE=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"5ab7d6046bce3a01f3279d00c10b71fa42563d71"</string>
+		</dict>
+		<key>MacOS/System.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			jiEHK0Gdi5Jov4kyLQIG3MYbTN0=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"8e21072b419d8b9268bf89322d0206dcc61b4cdd"</string>
+		</dict>
+		<key>MacOS/Tmds.DBus.Protocol.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			ziqBcESycqrVgtg3KkRcAOgpHvU=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"ce2a817044b272aad582d8372a445c00e8291ef5"</string>
+		</dict>
+		<key>MacOS/WindowsBase.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			/SN5V9ejWJuQ8CNBny3PtbmPcq8=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"fd237957d7a3589b90f023419f2dcfb5b98f72af"</string>
+		</dict>
+		<key>MacOS/createdump</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			mkEJ4iHzav0YlfJ8ilCa/QjzKqA=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"9a4109e221f36afd1895f27c8a509afd08f32aa0"</string>
+		</dict>
+		<key>MacOS/libAvaloniaNative.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			dpjnhMVoExVvlz2JEs+OCJwGYi0=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"7698e784c56813156f973d8912cf8e089c06622d" or cdhash H"a7f2b6032f102ec84f9a361c525f471bb9f263f8"</string>
+		</dict>
+		<key>MacOS/libHarfBuzzSharp.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			Tlq4CraPeT66o6WoZiW14U6JF30=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"4e5ab80ab68f793ebaa3a5a86625b5e14e89177d" or cdhash H"ae5239b380f171c0240b2b0851968fec8f0757b6"</string>
+		</dict>
+		<key>MacOS/libSkiaSharp.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			sptjTaCkF8pV0uuNibVkINHok1U=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"0087d0470ddaec2762250553802197fc33649660" or cdhash H"b29b634da0a417ca55d2eb8d89b56420d1e89355" or cdhash H"a54bb0dc43b10cd6f5343d2e3e5f255422f5a60f" or cdhash H"79ea75e0721f532c94167bf9b6ffd87d6c1b9f80"</string>
+		</dict>
+		<key>MacOS/libSystem.Globalization.Native.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			JJ/y1gIsscVTZy5M2/Z6daKbdds=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"249ff2d6022cb1c553672e4cdbf67a75a29b75db"</string>
+		</dict>
+		<key>MacOS/libSystem.IO.Compression.Native.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			NoR+cHrtRmar+HR2/2pC+ZRO9EY=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"36847e707aed4666abf87476ff6a42f9944ef446"</string>
+		</dict>
+		<key>MacOS/libSystem.Native.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			M9yQ6apnkYEV1RGeXMtWTuSZHRY=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"33dc90e9aa67918115d5119e5ccb564ee4991d16"</string>
+		</dict>
+		<key>MacOS/libSystem.Net.Security.Native.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			BZvpqWBfbS1AHrvoThOPYYaizr0=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"059be9a9605f6d2d401ebbe84e138f6186a2cebd"</string>
+		</dict>
+		<key>MacOS/libSystem.Security.Cryptography.Native.Apple.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			OECId4C8bV2Tdg1los3P0RliS2Q=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"3840887780bc6d5d93760d65a2cdcfd119624b64"</string>
+		</dict>
+		<key>MacOS/libclrgc.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			vNLWueaKExAvedlPufYlL2vyrOw=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"bcd2d6b9e68a13102f79d94fb9f6252f6bf2acec"</string>
+		</dict>
+		<key>MacOS/libclrgcexp.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			bCU7BxTh5TZwC48yzHEMBomVHJ0=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"6c253b0714e1e536700b8f32cc710c0689951c9d"</string>
+		</dict>
+		<key>MacOS/libclrjit.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			0wOrxuv+AaeUgXswAnPEIahcNpY=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"d303abc6ebfe01a794817b300273c421a85c3696"</string>
+		</dict>
+		<key>MacOS/libcoreclr.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			9xBjwzXVzgOVjXjYsvYnzLJ4XwQ=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"f71063c335d5ce03958d78d8b2f627ccb2785f04"</string>
+		</dict>
+		<key>MacOS/libhostfxr.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			xus+jhHjQszV1wQXhSBMrN51czg=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"c6eb3e8e11e342ccd5d7041785204cacde757338"</string>
+		</dict>
+		<key>MacOS/libhostpolicy.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			QHxYK7+l66D9lxmV9js3DKiU8xs=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"407c582bbfa5eba0fd971995f63b370ca894f31b"</string>
+		</dict>
+		<key>MacOS/libmscordaccore.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			IQaVOsUjPXouKOm4rETgdWGcKc4=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"2106953ac5233d7a2e28e9b8ac44e075619c29ce"</string>
+		</dict>
+		<key>MacOS/libmscordbi.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			n7OGFMPztzTggDS8zAV114JxZpg=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"9fb38614c3f3b734e08034bccc0575d782716698"</string>
+		</dict>
+		<key>MacOS/mscorlib.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			R4CRta3sUKpVlb73E7Z+yTiaOLE=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"478091b5adec50aa5595bef713b67ec9389a38b1"</string>
+		</dict>
+		<key>MacOS/netstandard.dll</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			IVXvoVtR6TsTr959vXLnrgcjYik=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"2155efa15b51e93b13afde7dbd72e7ae07236229"</string>
+		</dict>
+		<key>MacOS/nqrun</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			V5W8xhS8QRra5JF1vMfDQgHPbxI=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"5795bcc614bc411adae49175bcc7c34201cf6f12"</string>
+		</dict>
+		<key>Resources/NQJudge.icns</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			8l31BRPu16TaHxZN5EWtRGy3HnjUHPz3Mw5jsUNGOmY=
+			</data>
+		</dict>
+	</dict>
+	<key>rules</key>
+	<dict>
+		<key>^Resources/</key>
+		<true/>
+		<key>^Resources/.*\.lproj/</key>
+		<dict>
+			<key>optional</key>
+			<true/>
+			<key>weight</key>
+			<real>1000</real>
+		</dict>
+		<key>^Resources/.*\.lproj/locversion.plist$</key>
+		<dict>
+			<key>omit</key>
+			<true/>
+			<key>weight</key>
+			<real>1100</real>
+		</dict>
+		<key>^Resources/Base\.lproj/</key>
+		<dict>
+			<key>weight</key>
+			<real>1010</real>
+		</dict>
+		<key>^version.plist$</key>
+		<true/>
+	</dict>
+	<key>rules2</key>
+	<dict>
+		<key>.*\.dSYM($|/)</key>
+		<dict>
+			<key>weight</key>
+			<real>11</real>
+		</dict>
+		<key>^(.*/)?\.DS_Store$</key>
+		<dict>
+			<key>omit</key>
+			<true/>
+			<key>weight</key>
+			<real>2000</real>
+		</dict>
+		<key>^(Frameworks|SharedFrameworks|PlugIns|Plug-ins|XPCServices|Helpers|MacOS|Library/(Automator|Spotlight|LoginItems))/</key>
+		<dict>
+			<key>nested</key>
+			<true/>
+			<key>weight</key>
+			<real>10</real>
+		</dict>
+		<key>^.*</key>
+		<true/>
+		<key>^Info\.plist$</key>
+		<dict>
+			<key>omit</key>
+			<true/>
+			<key>weight</key>
+			<real>20</real>
+		</dict>
+		<key>^PkgInfo$</key>
+		<dict>
+			<key>omit</key>
+			<true/>
+			<key>weight</key>
+			<real>20</real>
+		</dict>
+		<key>^Resources/</key>
+		<dict>
+			<key>weight</key>
+			<real>20</real>
+		</dict>
+		<key>^Resources/.*\.lproj/</key>
+		<dict>
+			<key>optional</key>
+			<true/>
+			<key>weight</key>
+			<real>1000</real>
+		</dict>
+		<key>^Resources/.*\.lproj/locversion.plist$</key>
+		<dict>
+			<key>omit</key>
+			<true/>
+			<key>weight</key>
+			<real>1100</real>
+		</dict>
+		<key>^Resources/Base\.lproj/</key>
+		<dict>
+			<key>weight</key>
+			<real>1010</real>
+		</dict>
+		<key>^[^/]+$</key>
+		<dict>
+			<key>nested</key>
+			<true/>
+			<key>weight</key>
+			<real>10</real>
+		</dict>
+		<key>^embedded\.provisionprofile$</key>
+		<dict>
+			<key>weight</key>
+			<real>20</real>
+		</dict>
+		<key>^version\.plist$</key>
+		<dict>
+			<key>weight</key>
+			<real>20</real>
+		</dict>
+	</dict>
+</dict>
+</plist>

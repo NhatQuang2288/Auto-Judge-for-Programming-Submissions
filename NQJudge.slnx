@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/AutoJudge.Core/AutoJudge.Core.csproj" />
+    <Project Path="src/AutoJudge.Desktop/AutoJudge.Desktop.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/AutoJudge.Desktop.Tests/AutoJudge.Desktop.Tests.csproj" />
+    <Project Path="tests/AutoJudge.Tests/AutoJudge.Tests.csproj" />
+  </Folder>
+</Solution>

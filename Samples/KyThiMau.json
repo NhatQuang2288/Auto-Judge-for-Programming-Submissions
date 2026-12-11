@@ -1,0 +1,116 @@
+{
+  "Name": "Kỳ thi mẫu – bài SUM",
+  "TasksDirectory": "Tasks",
+  "SubmissionsDirectory": "Submissions",
+  "Problems": [
+    {
+      "Code": "SUM",
+      "Name": "Tính tổng dãy số",
+      "TimeLimitMs": 1000,
+      "MemoryLimitMb": 256,
+      "IoMode": "Stdio",
+      "InputFileName": "",
+      "OutputFileName": "",
+      "TotalScore": 10,
+      "ScoringMode": "Equal",
+      "Checker": "IgnoreTrailingWhitespace",
+      "IgnoreCase": false,
+      "FloatEpsilon": 1E-06,
+      "CustomCheckerPath": "",
+      "TestsDirectory": "Tasks/SUM",
+      "Tests": [
+        {
+          "Name": "Test01",
+          "InputPath": "Tasks/SUM/Test01/SUM.INP",
+          "OutputPath": "Tasks/SUM/Test01/SUM.OUT",
+          "Score": 1,
+          "TimeLimitMs": null,
+          "MemoryLimitMb": null
+        },
+        {
+          "Name": "Test02",
+          "InputPath": "Tasks/SUM/Test02/SUM.INP",
+          "OutputPath": "Tasks/SUM/Test02/SUM.OUT",
+          "Score": 1,
+          "TimeLimitMs": null,
+          "MemoryLimitMb": null
+        },
+        {
+          "Name": "Test03",
+          "InputPath": "Tasks/SUM/Test03/SUM.INP",
+          "OutputPath": "Tasks/SUM/Test03/SUM.OUT",
+          "Score": 1,
+          "TimeLimitMs": null,
+          "MemoryLimitMb": null
+        },
+        {
+          "Name": "Test04",
+          "InputPath": "Tasks/SUM/Test04/SUM.INP",
+          "OutputPath": "Tasks/SUM/Test04/SUM.OUT",
+          "Score": 1,
+          "TimeLimitMs": null,
+          "MemoryLimitMb": null
+        },
+        {
+          "Name": "Test05",
+          "InputPath": "Tasks/SUM/Test05/SUM.INP",
+          "OutputPath": "Tasks/SUM/Test05/SUM.OUT",
+          "Score": 1,
+          "TimeLimitMs": null,
+          "MemoryLimitMb": null
+        }
+      ]
+    }
+  ],
+  "Submissions": [
+    {
+      "Contestant": "TS01_AC_cpp",
+      "ProblemCode": "SUM",
+      "SourcePath": "Submissions/TS01_AC_cpp/SUM.cpp",
+      "LanguageId": "cpp"
+    },
+    {
+      "Contestant": "TS02_WA_cpp",
+      "ProblemCode": "SUM",
+      "SourcePath": "Submissions/TS02_WA_cpp/SUM.cpp",
+      "LanguageId": "cpp"
+    },
+    {
+      "Contestant": "TS03_TLE_cpp",
+      "ProblemCode": "SUM",
+      "SourcePath": "Submissions/TS03_TLE_cpp/SUM.cpp",
+      "LanguageId": "cpp"
+    },
+    {
+      "Contestant": "TS04_MLE_cpp",
+      "ProblemCode": "SUM",
+      "SourcePath": "Submissions/TS04_MLE_cpp/SUM.cpp",
+      "LanguageId": "cpp"
+    },
+    {
+      "Contestant": "TS05_RE_cpp",
+      "ProblemCode": "SUM",
+      "SourcePath": "Submissions/TS05_RE_cpp/SUM.cpp",
+      "LanguageId": "cpp"
+    },
+    {
+      "Contestant": "TS06_CE_cpp",
+      "ProblemCode": "SUM",
+      "SourcePath": "Submissions/TS06_CE_cpp/SUM.cpp",
+      "LanguageId": "cpp"
+    },
+    {
+      "Contestant": "TS07_AC_py",
+      "ProblemCode": "SUM",
+      "SourcePath": "Submissions/TS07_AC_py/SUM.py",
+      "LanguageId": "python"
+    },
+    {
+      "Contestant": "TS08_AC_pas",
+      "ProblemCode": "SUM",
+      "SourcePath": "Submissions/TS08_AC_pas/SUM.pas",
+      "LanguageId": "pascal"
+    }
+  ],
+  "Results": []
+}
